@@ -1,0 +1,110 @@
+/*
+ * Danport Delivery Rate Calculator - wp-admin styles.
+ *
+ * Deliberately plain: native WordPress look, no glassmorphism in the dashboard.
+ */
+
+.ddrc-admin .ddrc-table {
+	margin: 12px 0 20px;
+}
+
+.ddrc-admin .ddrc-table th,
+.ddrc-admin .ddrc-table td {
+	vertical-align: middle;
+}
+
+.ddrc-admin .ddrc-table code {
+	font-size: 11px;
+	color: #646970;
+	background: none;
+	padding: 0;
+}
+
+.ddrc-admin .ddrc-type-checks {
+	min-width: 220px;
+}
+
+.ddrc-admin .ddrc-type-checks label {
+	display: block;
+	margin-bottom: 3px;
+	font-size: 12px;
+	line-height: 1.5;
+	white-space: nowrap;
+}
+
+.ddrc-admin .ddrc-status {
+	max-width: 780px;
+	margin: 12px 0;
+}
+
+.ddrc-admin .ddrc-badge {
+	display: inline-block;
+	min-width: 62px;
+	margin-right: 8px;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 11px;
+	font-weight: 600;
+	text-align: center;
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+}
+
+.ddrc-admin .ddrc-badge-ok {
+	background: #edfaef;
+	border: 1px solid #46b450;
+	color: #1e6b26;
+}
+
+.ddrc-admin .ddrc-badge-bad {
+	background: #fcf0f1;
+	border: 1px solid #d63638;
+	color: #9c2528;
+}
+
+.ddrc-admin .ddrc-list {
+	margin: 8px 0 20px 20px;
+	list-style: disc;
+}
+
+.ddrc-admin .ddrc-remove-row {
+	color: #b32d2e;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.ddrc-admin .ddrc-remove-row:hover {
+	color: #8a2424;
+	text-decoration: underline;
+}
+
+.ddrc-admin .ddrc-empty-row td {
+	color: #646970;
+	font-style: italic;
+}
+
+.ddrc-admin .form-table th {
+	width: 280px;
+}
+
+.ddrc-admin .description {
+	max-width: 62em;
+}
+
+/* Request detail meta box */
+.ddrc-request-detail h3 {
+	margin: 20px 0 8px;
+	font-size: 14px;
+}
+
+.ddrc-request-detail h3:first-child {
+	margin-top: 0;
+}
+
+.ddrc-request-detail table {
+	margin-bottom: 8px;
+}
+
+.ddrc-request-detail th {
+	font-weight: 600;
+}
